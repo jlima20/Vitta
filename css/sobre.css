@@ -1,0 +1,325 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #E6F4EA;
+  color: #1b4332;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.acessibilidade {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  max-width: 1280px;
+  margin: 0 auto;
+  border-bottom: 2px solid #2D6A4F;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.menu {
+  list-style: none;
+  align-items: center;
+  display: flex;
+  gap: 2rem;
+  margin-left: 97px;
+  padding: 0;
+}
+
+.menu li {
+  margin: 0;
+  padding: 0;
+}
+
+.menu .link {
+  font-weight: 500;
+  display: inline-block;
+  line-height: 1;
+  padding: 0.25rem 0;
+}
+
+.link {
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.link:hover {
+  color: #2D6A4F;
+  text-decoration: underline;
+}
+
+.hidden {
+  display: none;
+}
+
+.botao {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  transition: background-color 0.2s;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.botao:hover {
+  background-color: #2D6A4F;
+}
+
+#fontSizeSelector {
+  font-size: 14px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin-left: 10px;
+  text-align: center;
+  border: 1px solid #000000;
+  min-width: 140px;
+  white-space: nowrap;
+}
+
+.icon {
+  width: 1em;
+  height: 1em;
+  vertical-align: middle;
+}
+
+.sobre-nos {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #D8F3DC;
+  color: #1B4332;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.sobre-nos h2 {
+  font-size: 2rem;
+  margin-bottom: 16px;
+  color: #2D6A4F;
+  text-align: center;
+}
+
+.sobre-nos p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 16px;
+  text-align: justify;
+}
+
+.sobre-nos strong {
+  color: #1B4332;
+}
+
+.sobre-nos em {
+  display: block;
+  margin-top: 24px;
+  font-style: italic;
+  color: #555;
+  text-align: center;
+}
+
+.rodape {
+  margin-top: 20px;
+  width: 100%;
+  background-color: #1B4332;
+  color: #E6F4EA;
+  padding: 1rem;
+  text-align: center;
+  font-size: 14px;
+  z-index: 1000;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.rodape a {
+  color: #95D5B2;
+  text-decoration: none;
+  margin: 0 8px;
+  font-weight: 500;
+}
+
+.rodape a:hover {
+  text-decoration: underline;
+  color: #74C69D;
+}
+
+.rodape i {
+  margin-right: 6px;
+  color: #95D5B2;
+  font-size: 1em;
+}
+
+.rodape .redes-sociais,
+.rodape .contato {
+  margin-top: 0.5rem;
+}
+
+.font-small {
+  font-size: 12px;
+}
+
+.font-normal {
+  font-size: 16px;
+}
+
+.font-large {
+  font-size: 18px;
+}
+
+.font-xlarge {
+  font-size: 20px;
+}
+
+.font-small .logo {
+  transform: scale(0.9);
+}
+
+.font-large .logo,
+.font-xlarge .logo {
+  transform: scale(1.1);
+}
+
+.font-small .botao {
+  font-size: 0.9em;
+}
+
+.font-large .botao,
+.font-xlarge .botao {
+  font-size: 1.2em;
+}
+
+.font-small #fontSizeSelector {
+  font-size: 0.9em;
+}
+
+.font-large #fontSizeSelector,
+.font-xlarge #fontSizeSelector {
+  font-size: 1.2em;
+}
+
+.font-small .rodape {
+  font-size: 12px;
+}
+
+.font-normal .rodape {
+  font-size: 14px;
+}
+
+.font-large .rodape {
+  font-size: 16px;
+}
+
+.font-xlarge .rodape {
+  font-size: 18px;
+}
+
+.font-small .sobre-nos p {
+  font-size: 0.9rem;
+}
+
+.font-normal .sobre-nos p {
+  font-size: 1.1rem;
+}
+
+.font-large .sobre-nos p {
+  font-size: 1.3rem;
+}
+
+.font-xlarge .sobre-nos p {
+  font-size: 1.5rem;
+}
+
+.font-small .sobre-nos h2 {
+  font-size: 1.4rem;
+}
+
+.font-normal .sobre-nos h2 {
+  font-size: 2rem;
+}
+
+.font-large .sobre-nos h2 {
+  font-size: 2.4rem;
+}
+
+.font-xlarge .sobre-nos h2 {
+  font-size: 2.8rem;
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 1rem;
+    margin-left: 0;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+  }
+
+  .acessibilidade {
+    justify-content: flex-start;
+    margin-top: 1rem;
+  }
+
+  .sobre, .texto, main, section {
+    width: 100%;
+    padding: 0 1rem;
+    box-sizing: border-box;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 1rem;
+  }
+
+  .rodape {
+    text-align: center;
+    padding: 1rem;
+  }
+
+  .redes-sociais, .contato {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  p {
+    line-height: 1.6;
+    text-align: left;
+  }
+}

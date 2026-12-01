@@ -1,0 +1,318 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #E6F4EA;
+  color: #1B4332;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.acessibilidade {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  max-width: 1280px;
+  margin: 0 auto;
+  border-bottom: 2px solid #2D6A4F;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.menu {
+  list-style: none;
+  align-items: center;
+  display: flex;
+  gap: 2rem;
+  margin-left: 97px;
+  padding: 0;
+}
+
+.menu li {
+  margin: 0;
+  padding: 0;
+}
+
+.menu .link {
+  font-weight: 500;
+  display: inline-block;
+  line-height: 1;
+  padding: 0.25rem 0;
+}
+
+.link {
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.link:hover {
+  color: #2D6A4F;
+  text-decoration: underline;
+}
+
+.hidden {
+  display: none;
+}
+
+.botao {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  transition: background-color 0.2s;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.botao:hover {
+  background-color: rgb(93, 86, 86);
+}
+
+.button {
+  margin-top: 20px;
+  padding: 10px;
+  width: 20%;
+  background-color: #1c734c;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #145135;
+}
+
+main {
+  max-width: 500px;
+  margin: 50px auto;
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input {
+  width: 50%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(4px);
+}
+
+select {
+  min-width: 140px;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(4px);
+  white-space: nowrap;
+}
+
+.error {
+  color: red;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: bold;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.rodape {
+  margin-top: 45px;
+  width: 100%;
+  position: absolute;
+  background-color: #1B4332;
+  color: #E6F4EA;
+  padding: 1rem;
+  text-align: center;
+  font-size: 14px;
+  z-index: 1000;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.rodape a {
+  color: #95D5B2;
+  text-decoration: none;
+  margin: 0 8px;
+  font-weight: 500;
+}
+
+.rodape a:hover {
+  text-decoration: underline;
+  color: #74C69D;
+}
+
+.rodape i {
+  margin-right: 6px;
+  color: #95D5B2;
+  font-size: 1em;
+}
+
+.rodape .redes-sociais,
+.rodape .contato {
+  margin-top: 0.5rem;
+}
+
+.font-small {
+  font-size: 12px;
+}
+
+.font-normal {
+  font-size: 16px;
+}
+
+.font-large {
+  font-size: 18px;
+}
+
+.font-xlarge {
+  font-size: 20px;
+}
+
+.font-small .logo {
+  transform: scale(0.9);
+}
+
+.font-large .logo,
+.font-xlarge .logo {
+  transform: scale(1.1);
+}
+
+.font-small .botao {
+  font-size: 0.9em;
+}
+
+.font-large .botao,
+.font-xlarge .botao {
+  font-size: 1.2em;
+}
+
+.font-small select {
+  font-size: 0.9em;
+}
+
+.font-large select,
+.font-xlarge select {
+  font-size: 1.2em;
+}
+
+.font-small .rodape {
+  font-size: 12px;
+}
+
+.font-normal .rodape {
+  font-size: 14px;
+}
+
+.font-large .rodape {
+  font-size: 16px;
+}
+
+.font-xlarge .rodape {
+  font-size: 18px;
+}
+
+.icon {
+  width: 1em;
+  height: 1em;
+  vertical-align: middle;
+}
+
+#fontSizeSelector {
+    font-size: 14px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    margin-left: 10px;
+    text-align: center;
+    border: 1px solid #000000;
+}
+
+.font-small #fontSizeSelector {
+  font-size: 0.9em;
+}
+
+.font-large #fontSizeSelector,
+.font-xlarge #fontSizeSelector {
+  font-size: 1.2em;
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 1rem;
+    margin-left: 0;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+  }
+
+  .acessibilidade {
+    justify-content: flex-start;
+    margin-top: 1rem;
+  }
+
+  form, .formulario-login, main, section {
+    width: 100%;
+    padding: 0 1rem;
+    box-sizing: border-box;
+  }
+
+  input, button, select {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+
+  .rodape {
+    text-align: center;
+    padding: 1rem;
+  }
+
+  .redes-sociais, .contato {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

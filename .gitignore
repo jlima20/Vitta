@@ -1,0 +1,16 @@
+# Configurações locais e credenciais
+.env
+.env.*
+!.env.example
+config.local.php
+php/config.local.php
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Dependências instaladas localmente
+/vendor/
+/node_modules/

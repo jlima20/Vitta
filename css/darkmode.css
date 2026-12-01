@@ -1,0 +1,96 @@
+body.dark-mode {
+    background-color: #1B4332;
+    color: #E6F4EA;
+}
+
+/* Botão */
+body.dark-mode .botao {
+    background-color: #40916C;
+    border: 1px solid #E6F4EA;
+    transition: background-color 0.2s;
+    color: #E6F4EA;
+}
+body.dark-mode .botao:hover {
+    background-color: rgb(93, 86, 86);
+}
+
+/* Navbar */
+body.dark-mode .navbar {
+    border-bottom: 2px solid #F8F9FA;
+}
+
+/* Rodapé */
+body.dark-mode .rodape {
+    background-color: #2D6A4F;
+    color: #E6F4EA;
+    border-top: 2px solid #F8F9FA;
+}
+body.dark-mode .rodape a {
+    color: #95D5B2;
+}
+body.dark-mode .rodape a:hover {
+    color: #74C69D;
+    text-decoration: underline;
+}
+body.dark-mode .rodape i {
+    color: #95D5B2;
+}
+
+/* Select fonte */
+body.dark-mode #fontSizeSelector {
+    background-color: #40916C;
+    color: #ffffff;
+    border: 1px solid #E6F4EA;
+}
+
+/* Ícones */
+body.dark-mode .icon {
+    stroke: #ffffff;
+}
+
+/* Links */
+body.dark-mode .link:hover {
+    color: #ffffff;
+}
+
+/* ===== PROFILE CARD ===== */
+body.dark-mode .profile-card {
+    background-color: #1B4332;
+    color: #e5e5e5;
+    border-color: #333;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.6);
+}
+
+body.dark-mode .profile-info h2 {
+    color: #2a9d8F !important;
+}
+body.dark-mode .profile-info p {
+    color: #dcdcdc !important;
+}
+
+/* Botão de ações */
+body.dark-mode .profile-actions a {
+    background: #52B788 !important;
+    color: #fff !important;
+}
+body.dark-mode .profile-actions a:hover {
+    background: #40916C !important;
+}
+
+/* Objetivos */
+body.dark-mode .objetivo-card {
+    background: #1b4332 !important;
+    color: #e6e6e6 !important;
+    border-color: #40916C !important;
+}
+
+body.dark-mode .objetivo-card strong {
+    color: #95D5B2 !important;
+}
+
+body.dark-mode .profile-card h2,
+body.dark-mode .profile-card h3,
+body.dark-mode .profile-card p,
+body.dark-mode .profile-card span {
+    color: #e5e5e5;
+}
